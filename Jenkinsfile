@@ -10,8 +10,8 @@ pipeline {
 
         stage('Run') {
             steps {
-                bat 'start cmd /c "dotnet run"'
-            }
+                bat 'dotnet run --urls=http://localhost:5005'
+           }
         }
     }
 }

@@ -8,10 +8,10 @@ pipeline {
             }
         }
 
-        stage('Run') {
+        stage('Publish') {
             steps {
-                bat 'dotnet run --urls=http://localhost:5005'
-           }
+                bat 'dotnet publish -c Release -o publish'
+            }
         }
     }
 }

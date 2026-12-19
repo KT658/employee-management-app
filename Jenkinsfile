@@ -4,6 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
+                bat 'if exist publish rmdir /s /q publish'
                 bat 'dotnet build'
             }
         }
